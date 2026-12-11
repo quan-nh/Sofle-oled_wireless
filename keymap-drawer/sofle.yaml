@@ -13,7 +13,7 @@ layers:
   - '9'
   - '0'
   - {t: ▽, type: trans}
-  - ESC
+  - TAB
   - Q
   - W
   - E
@@ -25,7 +25,7 @@ layers:
   - O
   - P
   - '-'
-  - TAB
+  - LCTRL
   - A
   - S
   - D
@@ -50,11 +50,11 @@ layers:
   - ','
   - .
   - /
-  - RSHFT
+  - ESCAPE
   - LEFT CONTROL
   - LALT
+  - LEFT GUI
   - lower
-  - LGUI
   - RETURN
   - SPACE
   - raise
@@ -86,7 +86,7 @@ layers:
   - '9'
   - '0'
   - F12
-  - TAB
+  - '~'
   - '!'
   - '@'
   - '#'
@@ -114,8 +114,8 @@ layers:
   - RIGHT SHIFT
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
   - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -236,8 +236,8 @@ layers:
   - ''
   - ''
   - ''
-  - {type: held}
   - ''
+  - {type: held}
   - ''
   - ''
   - {type: held}
