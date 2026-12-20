@@ -135,22 +135,22 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - INS
-  - PSCRN
-  - CMENU
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Gui+L
+  - Gui+1
+  - Gui+2
+  - Gui+E
+  - Gui+R
+  - Gui+T
   - PG UP
   - Alt+LEFT ARROW
   - UP
   - Alt+RIGHT
+  - Alt+BACKSPACE
   - {t: ▽, type: trans}
-  - BACKSPACE
   - {t: ▽, type: trans}
-  - LALT
-  - LCTRL
-  - LSHFT
+  - Gui+A
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - CLCK
   - PG DN
@@ -160,10 +160,10 @@ layers:
   - DEL
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - UNDO
-  - CUT
-  - COPY
-  - PASTE
+  - Gui+Z
+  - Gui+X
+  - Gui+C
+  - Gui+V
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -171,7 +171,7 @@ layers:
   - Gui+LEFT
   - {t: ▽, type: trans}
   - Gui+RIGHT
-  - {t: ▽, type: trans}
+  - Gui+BACKSPACE
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
